@@ -1,0 +1,3 @@
+Epoch: 10
+Prediction: a young girl in a pink shirt and blue jeans is walking down a path .
+Target: A little girl has her arms around a little boy standing on a wooden bridge in the woods .

@@ -1,0 +1,20 @@
+
+# Modeles entraines
+checkpoints/
+
+# Logs Slurm
+logs/
+
+# TensorBoard event files
+runs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environnements
+.venv/
+venv/
+
+# Fichiers temporaires
+.DS_Store
