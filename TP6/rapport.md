@@ -39,7 +39,7 @@ Le décodage JPEG, les transformations et la préparation des batchs sont effect
 
 ---
 
-# Exercice 1 - Mesure de référence
+# Exercice 1 
 
 Les mesures de référence finales ont été effectuées sur un **NVIDIA H100 NVL complet**, avec MIG désactivé.
 
@@ -137,7 +137,7 @@ Avec 3 workers, le chargement des images ne pénalise donc que légèrement l'en
 
 ---
 
-# Exercice 2 - Chargement des données et profilage
+# Exercice 2 
 
 ## 1. Effet des workers, de `pin_memory` et de la source
 
@@ -324,7 +324,7 @@ Le pipeline d'entrée est donc presque totalement masqué dans cette configurati
 
 ---
 
-# Exercice 3 - Précision mixte, `channels_last` et `torch.compile`
+# Exercice 3 
 
 ## 1. Mesures
 
@@ -611,7 +611,7 @@ Le meilleur top-1 atteint **99.4 %**.
 
 ---
 
-# Exercice 4 - Entraînement multi-GPU avec DDP
+# Exercice 4 
 
 Les expériences DDP utilisent deux GPU NVIDIA L4 situés sur deux nœuds distincts.
 
@@ -853,7 +853,7 @@ Enfin, pendant l'accumulation, `model.no_sync()` évite l'all-reduce sur les pre
 
 ---
 
-# Exercice 5 - Quantification int8 sur CPU
+# Exercice 5 
 
 ## 1. Résultats avec 200 images de calibration
 
@@ -1093,13 +1093,3 @@ Par rapport au fp32 compilé, le modèle est environ **3.95 fois plus petit** et
 C'est donc le meilleur compromis mesuré entre taille, latence et précision.
 
 ---
-
-## Conclusion
-
-Ce TP montre que l'accélération d'un réseau ne dépend pas d'une seule optimisation.
-
-Sur un GPU, le passage de fp32 à TF32 puis bf16 apporte déjà un gain important, mais `channels_last` et `torch.compile` permettent d'aller plus loin. À mesure que le GPU devient rapide, le chargement des données devient à son tour critique : le nombre de workers et le pré-redimensionnement des images ont alors une influence directe sur les performances.
-
-Le DDP montre l'effet inverse : ajouter un GPU n'apporte pas automatiquement une accélération. Dans notre cas, le réseau d'environ 1 Gbit/s est beaucoup trop lent pour synchroniser efficacement les gradients du ResNet-50 à chaque pas. Il faut réduire le volume communiqué et augmenter la quantité de calcul entre deux communications pour obtenir un gain.
-
-Enfin, pour l'inférence CPU, la quantification int8 est particulièrement efficace : le modèle final est presque quatre fois plus petit et quatre fois plus rapide que le fp32 compilé, sans perte de précision top-1 observée sur notre jeu de validation.
