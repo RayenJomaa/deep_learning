@@ -1,0 +1,25 @@
+Job 54748 sur arcadia-slurm-node-1 ; GPU : 0 ; CPU : 4
+Job 54748 sur arcadia-slurm-node-1
+Thu Nov 12 19:58:29 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.84                 Driver Version: 595.84         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 NVL                Off |   00000000:06:10.0 Off |                    0 |
+| N/A   40C    P0             67W /  400W |       0MiB /  95830MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+tag=ref-synth | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=713.2 | img_s_min=711.5 | img_s_max=713.4 | pic_memoire_go=5.95 | compilation_s=nan | epoque_s=nan
+[ref-async] retour de l'appel : 17.4 ms ; fin réelle du pas : 87.6 ms
+[ref-maxbatch] batch maximal (fp32) : 1128

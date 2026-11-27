@@ -1,0 +1,67 @@
+Job 56844 sur arcadia-slurm-node-3 ; GPU : 0 ; CPU : 4
+Job 56844 sur arcadia-slurm-node-3
+Thu Nov 26 08:49:20 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.84                 Driver Version: 595.84         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 NVL                Off |   00000000:06:10.0 Off |                    0 |
+| N/A   33C    P0             64W /  400W |       0MiB /  95830MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+tag=raw-w0 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=raw | workers=0 | pin_memory=True | batch=64 | img_s=204.7 | img_s_min=176.8 | img_s_max=232.7 | pic_memoire_go=5.95 | compilation_s=nan | epoque_s=nan
+tag=raw-w1 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=raw | workers=1 | pin_memory=True | batch=64 | img_s=296.0 | img_s_min=246.9 | img_s_max=345.0 | pic_memoire_go=5.95 | compilation_s=nan | epoque_s=nan
+tag=raw-w2 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=raw | workers=2 | pin_memory=True | batch=64 | img_s=555.7 | img_s_min=381.3 | img_s_max=730.2 | pic_memoire_go=5.95 | compilation_s=nan | epoque_s=nan
+tag=raw-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=raw | workers=3 | pin_memory=True | batch=64 | img_s=725.6 | img_s_min=720.5 | img_s_max=730.6 | pic_memoire_go=5.95 | compilation_s=nan | epoque_s=nan
+tag=raw-w3-nopin | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=raw | workers=3 | pin_memory=False | batch=64 | img_s=651.3 | img_s_min=651.1 | img_s_max=651.4 | pic_memoire_go=5.95 | compilation_s=nan | epoque_s=nan
+tag=small-w0 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=small | workers=0 | pin_memory=True | batch=64 | img_s=289.7 | img_s_min=267.9 | img_s_max=311.6 | pic_memoire_go=5.95 | compilation_s=nan | epoque_s=nan
+tag=small-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=small | workers=3 | pin_memory=True | batch=64 | img_s=709.3 | img_s_min=689.9 | img_s_max=728.8 | pic_memoire_go=5.95 | compilation_s=nan | epoque_s=nan
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+autograd::engine::evaluate_function: ConvolutionBack...         1.02%       8.295ms        18.65%     151.658ms     572.295us       0.000us         0.00%     250.998ms     947.163us           265  
+                                   ConvolutionBackward0         0.16%       1.284ms        16.88%     137.324ms     518.203us       0.000us         0.00%     245.340ms     925.813us           265  
+                             aten::convolution_backward         1.74%      14.153ms        16.73%     136.040ms     513.358us     245.340ms        43.32%     245.340ms     925.813us           265  
+                                          ProfilerStep*         0.00%       0.000us         0.00%       0.000us       0.000us     135.370ms        23.90%     135.370ms      13.537ms            10  
+                                          ProfilerStep*        15.68%     127.507ms        52.75%     429.000ms      85.800ms       0.000us         0.00%     125.080ms      25.016ms             5  
+void wgrad_alg0_engine<float, 128, 5, 5, 3, 3, 3, fa...         0.00%       0.000us         0.00%       0.000us       0.000us     110.769ms        19.56%     110.769ms     692.306us           160  
+void cudnn::detail::dgrad_engine<float, 512, 6, 5, 3...         0.00%       0.000us         0.00%       0.000us       0.000us      99.031ms        17.49%      99.031ms     380.888us           260  
+sm80_xmma_fprop_implicit_gemm_f32f32_f32f32_f32_nchw...         0.00%       0.000us         0.00%       0.000us       0.000us      92.529ms        16.34%      92.529ms     314.725us           294  
+                                           aten::conv2d         0.10%     834.538us         3.55%      28.877ms     108.971us       0.000us         0.00%      84.497ms     318.855us           265  
+                                      aten::convolution         0.20%       1.589ms         3.45%      28.043ms     105.822us       0.000us         0.00%      84.497ms     318.855us           265  
+                                     aten::_convolution         0.16%       1.335ms         3.25%      26.454ms      99.826us       0.000us         0.00%      84.497ms     318.855us           265  
+                                aten::cudnn_convolution         1.41%      11.492ms         3.09%      25.119ms      94.790us      84.497ms        14.92%      84.497ms     318.855us           265  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 813.330ms
+Self CUDA time total: 566.368ms
+
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+autograd::engine::evaluate_function: ConvolutionBack...         2.26%      19.682ms        19.47%     169.304ms     638.882us       0.000us         0.00%     251.094ms     947.525us           265  
+                                   ConvolutionBackward0         0.14%       1.198ms        16.64%     144.693ms     546.010us       0.000us         0.00%     245.426ms     926.135us           265  
+                             aten::convolution_backward         1.57%      13.614ms        16.51%     143.495ms     541.490us     245.426ms        43.24%     245.426ms     926.135us           265  
+                                          ProfilerStep*         0.00%       0.000us         0.00%       0.000us       0.000us     135.492ms        23.87%     135.492ms      13.549ms            10  
+                                          ProfilerStep*        12.83%     111.571ms        49.23%     427.979ms      85.596ms       0.000us         0.00%     125.108ms      25.022ms             5  
+void wgrad_alg0_engine<float, 128, 5, 5, 3, 3, 3, fa...         0.00%       0.000us         0.00%       0.000us       0.000us     111.332ms        19.61%     111.332ms     691.502us           161  
+void cudnn::detail::dgrad_engine<float, 512, 6, 5, 3...         0.00%       0.000us         0.00%       0.000us       0.000us      99.150ms        17.47%      99.150ms     379.884us           261  
+sm80_xmma_fprop_implicit_gemm_f32f32_f32f32_f32_nchw...         0.00%       0.000us         0.00%       0.000us       0.000us      92.429ms        16.28%      92.429ms     314.384us           294  
+                                           aten::conv2d         0.07%     604.548us         3.22%      28.036ms     105.796us       0.000us         0.00%      84.435ms     318.624us           265  
+                                      aten::convolution         0.17%       1.477ms         3.16%      27.431ms     103.515us       0.000us         0.00%      84.435ms     318.624us           265  
+                                     aten::_convolution         0.12%       1.053ms         2.99%      25.954ms      97.940us       0.000us         0.00%      84.435ms     318.624us           265  
+                                aten::cudnn_convolution         0.79%       6.894ms         2.86%      24.901ms      93.965us      84.435ms        14.88%      84.435ms     318.624us           265  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 869.391ms
+Self CUDA time total: 567.594ms
+

@@ -1,0 +1,29 @@
+Job 56874 sur arcadia-slurm-node-4 ; GPU : 0 ; CPU : 4
+Job 56874 sur arcadia-slurm-node-4
+Thu Nov 26 11:08:56 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.84                 Driver Version: 595.84         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 NVL                Off |   00000000:06:10.0 Off |                    0 |
+| N/A   31C    P0             64W /  400W |       0MiB /  95830MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+tag=calib200 | variante=fp32-eager | threads=4 | calibration= | taille_mo=94.3 | latence_ms=39.34 | premier_appel_s=0.0 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.0 | n_val=500
+tag=calib200 | variante=fp32 | threads=4 | calibration= | taille_mo=94.3 | latence_ms=30.69 | premier_appel_s=49.6 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.0 | n_val=500
+tag=calib200 | variante=bf16 | threads=4 | calibration= | taille_mo=47.2 | latence_ms=11.77 | premier_appel_s=5.1 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.0201 | n_val=500
+tag=calib200 | variante=int8 | threads=4 | calibration=200 | taille_mo=23.9 | latence_ms=7.61 | premier_appel_s=2.8 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.0906 | n_val=500
+tag=calib10 | variante=int8 | threads=4 | calibration=10 | taille_mo=23.9 | latence_ms=7.63 | premier_appel_s=4.2 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.1014 | n_val=500
+tag=threads1 | variante=fp32 | threads=1 | calibration= | taille_mo=94.3 | latence_ms=72.64 | premier_appel_s=6.1 | top1_val=0.99 | accord_fp32=1.0 | ecart_logits=0.0 | n_val=100
+tag=threads1 | variante=int8 | threads=1 | calibration=200 | taille_mo=23.9 | latence_ms=23.45 | premier_appel_s=4.9 | top1_val=0.99 | accord_fp32=1.0 | ecart_logits=0.0988 | n_val=100

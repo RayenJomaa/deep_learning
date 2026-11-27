@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/mnt/hdd/homes/mjomaa/CSC8607/TP6/check_env.py", line 9, in <module>
+    from common import RAW_ROOT, SMALL_ROOT, WNIDS, build_model
+ModuleNotFoundError: No module named 'common'

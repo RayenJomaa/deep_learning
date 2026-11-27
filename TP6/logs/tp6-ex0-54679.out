@@ -1,0 +1,47 @@
+Job 54679 sur arcadia-slurm-node-2 ; GPU : MIG-2d27b609-3f9c-5031-8863-128b09e22f2c ; CPU : 4
+Job 54679 sur arcadia-slurm-node-2
+Thu Nov 12 11:53:48 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.84                 Driver Version: 595.84         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 NVL                Off |   00000000:06:10.0 Off |                   On |
+| N/A   48C    P0            125W /  400W |    1572MiB /  95830MiB |     N/A      Default |
+|                                         |                        |              Enabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| MIG devices:                                                                            |
++------------------+----------------------------------+-----------+-----------------------+
+| GPU  GI  CI  MIG |              Shared Memory-Usage |        Vol|        Shared         |
+|      ID  ID  Dev |                Shared BAR1-Usage | SM     Unc| CE ENC  DEC  OFA  JPG |
+|                  |                                  |        ECC|                       |
+|==================+==================================+===========+=======================|
+|  0   12   0   0  |              15MiB / 11008MiB    | 16      0 |  1   0    1    0    1 |
+|                  |               0MiB /  4404MiB    |           |                       |
++------------------+----------------------------------+-----------+-----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Machine        : arcadia-slurm-node-2
+Python         : 3.10.21
+torch          : 2.14.1+cu130 (CUDA 13.0)
+torchvision    : 0.29.2+cu132
+torchao        : 0.18.0
+CPU alloués    : 4  (x86_64)
+Drapeaux CPU   : avx512f, avx512_vnni, avx512_bf16
+gcc            : /usr/bin/gcc
+GPU            : NVIDIA H100 NVL MIG 1g.12gb
+Mémoire GPU    : 11008 Mio au total, 10898 Mio libres
+bf16 supporté  : True
+Données raw    : /mnt/ssd/imagenet/2012 -> (12894, 500) images (train, val)
+Données small  : /tmp/mjomaa/tp6/imagenet10_256 -> (12894, 500) images (train, val)
+Poids ResNet-50 pré-entraînés : OK

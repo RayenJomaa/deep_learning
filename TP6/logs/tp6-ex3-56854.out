@@ -1,0 +1,36 @@
+Job 56854 sur arcadia-slurm-node-3 ; GPU : 0 ; CPU : 4
+Job 56854 sur arcadia-slurm-node-3
+Thu Nov 26 09:17:27 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.84                 Driver Version: 595.84         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 NVL                Off |   00000000:06:10.0 Off |                    0 |
+| N/A   32C    P0             64W /  400W |       0MiB /  95830MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+tag=fp32-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=737.0 | img_s_min=737.0 | img_s_max=739.9 | pic_memoire_go=5.95 | compilation_s=nan | epoque_s=nan
+tag=tf32-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=tf32 | channels_last=False | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=1682.3 | img_s_min=1682.0 | img_s_max=1714.4 | pic_memoire_go=5.93 | compilation_s=nan | epoque_s=nan
+tag=bf16-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=False | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=1995.7 | img_s_min=1992.6 | img_s_max=1996.4 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=2671.9 | img_s_min=2666.2 | img_s_max=3020.9 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-compile-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=4350.3 | img_s_min=4281.0 | img_s_max=4388.2 | pic_memoire_go=3.07 | compilation_s=41.8 | epoque_s=nan
+tag=bf16-cl-raw-w1 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=raw | workers=1 | pin_memory=True | batch=64 | img_s=306.7 | img_s_min=220.0 | img_s_max=319.5 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-compile-raw-w1 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=raw | workers=1 | pin_memory=True | batch=64 | img_s=287.9 | img_s_min=239.1 | img_s_max=320.5 | pic_memoire_go=3.07 | compilation_s=5.5 | epoque_s=nan
+tag=bf16-cl-raw-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=raw | workers=3 | pin_memory=True | batch=64 | img_s=1634.1 | img_s_min=1360.1 | img_s_max=3306.7 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-compile-raw-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=raw | workers=3 | pin_memory=True | batch=64 | img_s=3045.3 | img_s_min=2116.4 | img_s_max=3135.1 | pic_memoire_go=3.07 | compilation_s=3.7 | epoque_s=nan
+tag=bf16-cl-small-w1 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=small | workers=1 | pin_memory=True | batch=64 | img_s=480.4 | img_s_min=468.3 | img_s_max=488.2 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-compile-small-w1 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=small | workers=1 | pin_memory=True | batch=64 | img_s=486.8 | img_s_min=478.0 | img_s_max=503.5 | pic_memoire_go=3.07 | compilation_s=3.3 | epoque_s=nan
+tag=bf16-cl-small-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=small | workers=3 | pin_memory=True | batch=64 | img_s=1932.0 | img_s_min=1415.9 | img_s_max=2084.8 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-compile-small-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=small | workers=3 | pin_memory=True | batch=64 | img_s=4243.3 | img_s_min=2784.8 | img_s_max=4285.1 | pic_memoire_go=3.07 | compilation_s=3.7 | epoque_s=nan
+[maxbatch-bf16] batch maximal (bf16) : 2200

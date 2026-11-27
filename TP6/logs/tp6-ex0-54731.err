@@ -1,0 +1,3 @@
+ERREUR : ce job n'a pas reçu une instance MIG.
+CUDA_VISIBLE_DEVICES=0
+Job annulé pour ne pas fausser les mesures du TP6.

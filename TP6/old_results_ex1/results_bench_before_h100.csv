@@ -1,0 +1,2 @@
+tag,materiel,arch,precision,channels_last,compile,donnees,workers,pin_memory,batch,img_s,img_s_min,img_s_max,pic_memoire_go,compilation_s,epoque_s
+ref-synth,NVIDIA H100 NVL,resnet50,fp32,False,False,synthetic,,,64,719.7,718.2,723.1,5.95,nan,nan

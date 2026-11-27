@@ -1,0 +1,8 @@
+tag,variante,threads,calibration,taille_mo,latence_ms,premier_appel_s,top1_val,accord_fp32,ecart_logits,n_val
+calib200,fp32-eager,4,,94.3,39.34,0.0,0.994,1.0,0.0,500
+calib200,fp32,4,,94.3,30.69,49.6,0.994,1.0,0.0,500
+calib200,bf16,4,,47.2,11.77,5.1,0.994,1.0,0.0201,500
+calib200,int8,4,200,23.9,7.61,2.8,0.994,1.0,0.0906,500
+calib10,int8,4,10,23.9,7.63,4.2,0.994,1.0,0.1014,500
+threads1,fp32,1,,94.3,72.64,6.1,0.99,1.0,0.0,100
+threads1,int8,1,200,23.9,23.45,4.9,0.99,1.0,0.0988,100
