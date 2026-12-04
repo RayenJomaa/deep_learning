@@ -1,0 +1,4 @@
+tag,loss,epochs,best_epoch,seed,margin,arc_s,arc_m,R1_val,R@1,R@2,R@4,R@8,R1_train_classes,total_min
+imagenet,none,0,0,0,0.2,30.0,0.3,0.8641,0.4784,0.6055,0.7326,0.8385,0.6098,0.2
+triplet,triplet,15,10,0,0.2,30.0,0.3,0.8607,0.4659,0.5908,0.711,0.8194,0.8048,1.6
+arcface,arcface,15,5,0,0.2,30.0,0.3,0.8691,0.4954,0.6193,0.7301,0.8309,0.8771,1.5

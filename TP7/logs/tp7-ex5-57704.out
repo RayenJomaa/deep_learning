@@ -1,0 +1,22 @@
+CIFAR-10 : random
+CIFAR-10 : simclr-e30
+CIFAR-10 : teacher-ep500
+CIFAR-10 : sup-e30
+[triplet] requête Sage Thrasher → Rock Wren, Cactus Wren, House Wren, Field Sparrow, American Pipit
+[triplet] requête Rock Wren → Winter Wren, Winter Wren, Winter Wren, Winter Wren, Rock Wren
+[triplet] requête Red eyed Vireo → Blue headed Vireo, Western Wood Pewee, Warbling Vireo, Blue headed Vireo, Bank Swallow
+[triplet] requête American Redstart → Green tailed Towhee, Geococcyx, Pileated Woodpecker, Bohemian Waxwing, Cedar Waxwing
+[triplet] requête White crowned Sparrow → Least Tern, White crowned Sparrow, White crowned Sparrow, White crowned Sparrow, Least Tern
+[triplet] requête Golden winged Warbler → Hooded Warbler, Golden winged Warbler, Kentucky Warbler, Magnolia Warbler, Kentucky Warbler
+[triplet] requête Canada Warbler → Kentucky Warbler, Canada Warbler, Nashville Warbler, Yellow throated Vireo, Nashville Warbler
+[triplet] requête Blue headed Vireo → Cedar Waxwing, Sayornis, House Wren, Blue headed Vireo, Bewick Wren
+CUB : triplet, 3171 échecs en Recall@1 sur 5924 requêtes
+[arcface] requête Blue headed Vireo → Philadelphia Vireo, White eyed Vireo, Western Wood Pewee, Blue headed Vireo, Blue headed Vireo
+[arcface] requête White eyed Vireo → Palm Warbler, White eyed Vireo, Western Wood Pewee, Sayornis, Warbling Vireo
+[arcface] requête Geococcyx → Savannah Sparrow, Song Sparrow, Geococcyx, Geococcyx, Geococcyx
+[arcface] requête Barn Swallow → American Redstart, Barn Swallow, American Redstart, American Redstart, American Redstart
+[arcface] requête Mourning Warbler → Kentucky Warbler, Yellow throated Vireo, Bay breasted Warbler, Palm Warbler, White eyed Vireo
+[arcface] requête Golden winged Warbler → American Redstart, Myrtle Warbler, Golden winged Warbler, Golden winged Warbler, Golden winged Warbler
+[arcface] requête Red eyed Vireo → Black throated Sparrow, Black throated Sparrow, Black throated Sparrow, Black throated Sparrow, Great Grey Shrike
+[arcface] requête Caspian Tern → Forsters Tern, Caspian Tern, Artic Tern, Common Tern, Artic Tern
+CUB : arcface, 2997 échecs en Recall@1 sur 5924 requêtes

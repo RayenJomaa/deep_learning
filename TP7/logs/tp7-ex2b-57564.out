@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/mnt/hdd/homes/mjomaa/CSC8607/TP7/evaluate.py", line 65, in <module>
+    for frac in [float(x) for x in args.label_fracs.split(",")]:
+  File "/mnt/hdd/homes/mjomaa/CSC8607/TP7/evaluate.py", line 65, in <listcomp>
+    for frac in [float(x) for x in args.label_fracs.split(",")]:
+ValueError: could not convert string to float: '0.01~'
